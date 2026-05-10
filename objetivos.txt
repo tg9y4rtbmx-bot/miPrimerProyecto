@@ -1,3 +1,4 @@
 Objetivos del máster
 -Dominar el desarrollo integral
 -Crear un buen portfolio y despliegue en la nube
+Adaptarme a la Inteligencia Artificial y Metodologías Agiles
